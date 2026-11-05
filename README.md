@@ -9,10 +9,23 @@ Portfolio/
 ├── README.md
 └── Portfolio/
     ├── UT1/
+        ├── CSS/(TA10 a TA17)
+        └── HTML/(TA1 a TA9)
     ├── UT2/
+        ├── TA1-TA12/
+        ├── TA13
+        ├── ...
+        ├── TA22/
+        └── UCUteria-JS/
     ├── UT3/
     ├── UT4/
+        └── TAs/
+            ├── TA1/
+            ├── ...
+            ├── TA18/
+            └── Tienda/
     ├── UT5/
+        └── Ejemplo/
     └── UT6/
         ├── rollTheDice/
         ├── TAs/
