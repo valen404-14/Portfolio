@@ -1,0 +1,226 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nombre": "Platos principales",
+      "icono": "🍖"
+    },
+    {
+      "id": "2",
+      "nombre": "Pizzas",
+      "icono": "🍕"
+    },
+    {
+      "id": "3",
+      "nombre": "Hamburguesas y sándwiches",
+      "icono": "🍔"
+    },
+    {
+      "id": "4",
+      "nombre": "Pastas",
+      "icono": "🍝"
+    },
+    {
+      "id": "5",
+      "nombre": "Postres",
+      "icono": "🍰"
+    }
+  ],
+  "menus": [
+    {
+      "id": "1",
+      "categoriaId": "1",
+      "nombre": "Asado",
+      "descripcion": "Tira de asado a la parrilla con chorizo, morcilla y ensalada mixta",
+      "precio": 690,
+      "cantidad": 2,
+      "imagen": "https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 35,
+      "destacado": true,
+      "quantity": 7
+    },
+    {
+      "id": "2",
+      "categoriaId": "1",
+      "nombre": "Matambre a la pizza",
+      "descripcion": "Matambre tiernizado con salsa de tomate, muzzarella y orégano",
+      "precio": 560,
+      "cantidad": 6,
+      "imagen": "https://www.themealdb.com/images/media/meals/wf49qs1763075222.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 25,
+      "destacado": false,
+      "quantity": 5
+    },
+    {
+      "id": "3",
+      "categoriaId": "1",
+      "nombre": "Empanadas de carne (x3)",
+      "descripcion": "Empanadas al horno rellenas de carne cortada a cuchillo, huevo y aceitunas",
+      "precio": 360,
+      "cantidad": 20,
+      "imagen": "https://www.themealdb.com/images/media/meals/dxpc7j1764370714.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 15,
+      "destacado": false
+    },
+    {
+      "id": "4",
+      "categoriaId": "1",
+      "nombre": "Pollo a la naranja",
+      "descripcion": "Muslos de pollo glaseados en salsa de naranja con arroz blanco",
+      "precio": 480,
+      "cantidad": 10,
+      "imagen": "https://www.themealdb.com/images/media/meals/uuns781783804024.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 25,
+      "destacado": false
+    },
+    {
+      "id": "5",
+      "categoriaId": "1",
+      "nombre": "Strogonoff de carne",
+      "descripcion": "Tiras de lomo con champiñones en salsa cremosa, con arroz",
+      "precio": 520,
+      "cantidad": 7,
+      "imagen": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 25,
+      "destacado": false
+    },
+    {
+      "id": "6",
+      "categoriaId": "2",
+      "nombre": "Pizza margherita",
+      "descripcion": "Salsa de tomate, muzzarella fresca y albahaca",
+      "precio": 420,
+      "cantidad": 12,
+      "imagen": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
+      "vegetariano": true,
+      "tiempoPreparacion": 20,
+      "destacado": true
+    },
+    {
+      "id": "7",
+      "categoriaId": "3",
+      "nombre": "Hamburguesa clásica",
+      "descripcion": "Carne 180 g, cheddar, lechuga, tomate y cebolla en pan brioche, con papas",
+      "precio": 450,
+      "cantidad": 15,
+      "imagen": "https://www.themealdb.com/images/media/meals/44bzep1761848278.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 20,
+      "destacado": true
+    },
+    {
+      "id": "8",
+      "categoriaId": "3",
+      "nombre": "Hamburguesa de pollo y halloumi",
+      "descripcion": "Pechuga grillada, queso halloumi, rúcula y salsa de yogur",
+      "precio": 470,
+      "cantidad": 9,
+      "imagen": "https://www.themealdb.com/images/media/meals/vdwloy1713225718.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 20,
+      "destacado": false
+    },
+    {
+      "id": "9",
+      "categoriaId": "3",
+      "nombre": "Sándwich de pollo crispy",
+      "descripcion": "Pollo empanizado, pepinillos y mayonesa en pan de papa",
+      "precio": 410,
+      "cantidad": 11,
+      "imagen": "https://www.themealdb.com/images/media/meals/sbx7n71587673021.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 15,
+      "destacado": false
+    },
+    {
+      "id": "10",
+      "categoriaId": "4",
+      "nombre": "Spaghetti carbonara",
+      "descripcion": "Spaghetti con panceta, yema de huevo, parmesano y pimienta negra",
+      "precio": 440,
+      "cantidad": 10,
+      "imagen": "https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 20,
+      "destacado": false
+    },
+    {
+      "id": "11",
+      "categoriaId": "4",
+      "nombre": "Lasaña de carne",
+      "descripcion": "Capas de pasta, bolognesa, salsa blanca y queso gratinado",
+      "precio": 490,
+      "cantidad": 8,
+      "imagen": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg",
+      "vegetariano": false,
+      "tiempoPreparacion": 30,
+      "destacado": false
+    },
+    {
+      "id": "12",
+      "categoriaId": "4",
+      "nombre": "Fettuccine Alfredo",
+      "descripcion": "Fettuccine en salsa de crema, manteca y parmesano",
+      "precio": 420,
+      "cantidad": 10,
+      "imagen": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg",
+      "vegetariano": true,
+      "tiempoPreparacion": 20,
+      "destacado": false
+    },
+    {
+      "id": "13",
+      "categoriaId": "5",
+      "nombre": "Alfajores de maicena (x2)",
+      "descripcion": "Alfajores rellenos de dulce de leche con coco rallado",
+      "precio": 160,
+      "cantidad": 25,
+      "imagen": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg",
+      "vegetariano": true,
+      "tiempoPreparacion": 5,
+      "destacado": false
+    },
+    {
+      "id": "14",
+      "categoriaId": "5",
+      "nombre": "Arroz con leche",
+      "descripcion": "Arroz con leche casero con canela y cáscara de limón",
+      "precio": 180,
+      "cantidad": 14,
+      "imagen": "https://www.themealdb.com/images/media/meals/jp09191782856005.jpg",
+      "vegetariano": true,
+      "tiempoPreparacion": 5,
+      "destacado": false
+    },
+    {
+      "id": "15",
+      "categoriaId": "5",
+      "nombre": "Pie de manzana",
+      "descripcion": "Porción de pie de manzana con canela",
+      "precio": 210,
+      "cantidad": 10,
+      "imagen": "https://www.themealdb.com/images/media/meals/stnxzp1784835840.jpg",
+      "vegetariano": true,
+      "tiempoPreparacion": 5,
+      "destacado": false
+    },
+    {
+      "id": "16",
+      "categoriaId": "5",
+      "nombre": "Crumble de manzana y moras",
+      "descripcion": "Frutas horneadas con cobertura crocante, servido tibio con helado",
+      "precio": 240,
+      "cantidad": 0,
+      "imagen": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg",
+      "vegetariano": true,
+      "tiempoPreparacion": 10,
+      "destacado": false
+    }
+  ],
+  "compras": []
+}

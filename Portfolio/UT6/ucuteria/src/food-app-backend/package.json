@@ -1,0 +1,13 @@
+{
+  "name": "food-app-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend simulado con JSON Server para la Food App Mobile",
+  "scripts": {
+    "start": "json-server --watch db.json --host 0.0.0.0 --port 3000",
+    "reset": "node reset.js"
+  },
+  "devDependencies": {
+    "json-server": "0.17.4"
+  }
+}
