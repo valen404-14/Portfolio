@@ -1,0 +1,7 @@
+.contenedorGeral{
+    background-color: blueviolet;
+    border-radius: 15px;
+    justify-items: center;
+    justify-self: center;
+    width: 70%;
+}

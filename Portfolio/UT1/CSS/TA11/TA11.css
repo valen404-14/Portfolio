@@ -1,0 +1,16 @@
+.impar{
+    background-color: crimson;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#segundo {
+    color:dodgerblue;
+    font-size: 36px;
+}
+.tercero{
+    font-size: 24px;
+}
+#cuarto{
+    background-color: cadetblue;
+    font-size: 24px;
+    font-weight: bolder;
+}

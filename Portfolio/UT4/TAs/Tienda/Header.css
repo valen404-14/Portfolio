@@ -1,0 +1,11 @@
+.tituloHeader{
+    color: blue;
+    justify-self: center;
+    padding: 10px;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.contenedorHeader{
+    background-color: aquamarine;
+    margin:0px;
+}

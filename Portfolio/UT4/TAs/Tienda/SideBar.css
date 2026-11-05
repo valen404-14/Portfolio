@@ -1,0 +1,11 @@
+.contenedorGeneral{
+    border-style: solid;
+    border-color: black;
+    border-radius: 15px;
+    margin: 0px 50px 0px 25px;
+
+}
+
+.contenedorProductoSeleccionado{
+    display: flex;
+}

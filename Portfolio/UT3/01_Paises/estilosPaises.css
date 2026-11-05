@@ -1,0 +1,29 @@
+div,
+p {
+    width: 25%;
+    border-radius: 20px;
+    justify-self: center;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+
+}
+
+#megaContenedor {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100vw;
+    justify-content: center;
+}
+
+img {
+    width: 100px;
+}
+
+#aModificar {
+    width: 300px;
+
+}
+body{
+    background-color: palevioletred;
+}

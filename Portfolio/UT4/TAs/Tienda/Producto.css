@@ -1,0 +1,14 @@
+.contenedorProducto{
+    border-width: 2px;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    width: 150px;
+    margin: 10px;
+    justify-items: center;
+
+}
+.emoji{
+    font-size: 60px;
+    margin:3px 0px 0px 0px;
+}

@@ -1,0 +1,33 @@
+@media (min-width:1440px) {
+    body{
+        background-color:crimson;
+    }
+    p{
+        font-size: 24px;
+    }
+    img{
+        width: 50%;
+    }
+}
+@media (min-width:768px) and (max-width:1439px) {
+    body{
+        background-color:darkgreen;
+    }
+    p{
+        font-size: 18px;
+    }
+    img{
+        width: 70%;
+    }
+}
+@media (max-width:767px) {
+    body{
+        background-color: darkblue;
+    }
+    p{
+        font-size: 14px;
+    }
+    img{
+        width: 100%;
+    }
+}
