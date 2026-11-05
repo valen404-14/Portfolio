@@ -1,13 +1,24 @@
 # Portfolio
 
-Organización del repo:
--Readme.md
--Portfolio:
-  -UT1
-  -UT2
-  -UT3
-  -UT4
-  -UT5
-  -UT6
+Repositorio con los trabajos de cada UT y extras.
 
-UT4 se corre con "npm run dev", UT6 con "npx expo start"
+## Organización del repositorio
+
+```
+Portfolio/
+├── README.md
+└── Portfolio/
+    ├── UT1/
+    ├── UT2/
+    ├── UT3/
+    ├── UT4/
+    ├── UT5/
+    └── UT6/
+        ├── rollTheDice/
+        ├── TAs/
+        ├── ticTacToe/
+        └── ucuteria/
+```
+
+
+La UT4 se ejecuta con "npm run dev" y la UT6 con "npx expo start".
